@@ -10,15 +10,16 @@ built over the past year largely with AI-assisted development.
 
 Four Windows apps under [The Bureau of Stuff](https://apps.microsoft.com/search/publisher?name=The+Bureau+of+Stuff).
 Each adds a File Explorer right-click action — WinUI 3, a native shell extension, packaged as MSIX.
+The source, with its full commit history, is in the [The-Bureau-of-Stuff](https://github.com/The-Bureau-of-Stuff) organisation.
 
 | App | What it does | Repo |
 | --- | --- | --- |
-| [ClickTo: PDF](https://apps.microsoft.com/detail/9nf364x93v6l) | Combine images into one ordered PDF | [ClickToPdf](https://github.com/gavinjc/ClickToPdf) |
-| [ClickTo: Images](https://apps.microsoft.com/detail/9nw19cxqrll7) | Save PDF pages as PNG, JPEG or TIFF | [ClickToImages](https://github.com/gavinjc/ClickToImages) |
-| [ClickTo: Speech](https://apps.microsoft.com/detail/9n37b96cs0p5) | Turn documents into audio with Windows voices | [ClickToSpeech](https://github.com/gavinjc/ClickToSpeech) |
-| [ClickTo: Slideshow](https://apps.microsoft.com/detail/9plkc14mgc3n) | Photos and music into an MP4 or editable PowerPoint | [ClickToSlideshow](https://github.com/gavinjc/ClickToSlideshow) |
+| [ClickTo: PDF](https://apps.microsoft.com/detail/9nf364x93v6l) | Combine images into one ordered PDF | [ClickToPDF](https://github.com/The-Bureau-of-Stuff/ClickToPDF) |
+| [ClickTo: Images](https://apps.microsoft.com/detail/9nw19cxqrll7) | Save PDF pages as PNG, JPEG or TIFF | [ClickToImages](https://github.com/The-Bureau-of-Stuff/ClickToImages) |
+| [ClickTo: Speech](https://apps.microsoft.com/detail/9n37b96cs0p5) | Turn documents into audio with Windows voices | [ClickToSpeech](https://github.com/The-Bureau-of-Stuff/ClickToSpeech) |
+| [ClickTo: Slideshow](https://apps.microsoft.com/detail/9plkc14mgc3n) | Photos and music into an MP4 or editable PowerPoint | [ClickToSlideshow](https://github.com/The-Bureau-of-Stuff/ClickToSlideshow) |
 
-All four sit on [Bureau.Common](https://github.com/gavinjc/Bureau.Common) — shared WinUI chrome,
+All four sit on [Bureau.Common](https://github.com/The-Bureau-of-Stuff/Bureau.Common) — shared WinUI chrome,
 so the About dialog, Help, theming and message bar are written once.
 
 ### Other projects
