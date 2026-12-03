@@ -4,7 +4,7 @@ Software engineer in Melbourne, Australia. Twenty-five years of it, mostly C++ o
 enterprise systems.
 
 What's here is the other half: Windows applications, local-first AI, and developer tooling,
-built over the past year largely with AI-assisted development.
+built with AI-assisted development.
 
 ### Published on the Microsoft Store
 
