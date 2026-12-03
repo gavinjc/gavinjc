@@ -4,7 +4,7 @@ Software engineer in Melbourne, Australia. Twenty-five years of it, mostly C++ o
 enterprise systems.
 
 What's here is the other half: Windows applications, local-first AI, and developer tooling,
-built with AI-assisted development.
+built with AI-assisted development. Portfolio and write-ups: [gavinjc.github.io](https://gavinjc.github.io/).
 
 ### Published on the Microsoft Store
 
